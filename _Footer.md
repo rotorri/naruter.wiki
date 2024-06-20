@@ -1,0 +1,1 @@
+Naruter copyright ⓒ since by 2024 Rotorri
